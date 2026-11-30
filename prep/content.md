@@ -80,7 +80,10 @@ Going back to the hardware:
   * The words can also be deleted in real time without leaving any traces
   * The words are written in a book with empty pages
   * Expensive
-  * The machine would have a writing utensil (looks like a pen) that writes in different fonts, but you cannot change it after you select one at the start except it's held by robotic claws that write an
+  * The machine would have a writing utensil (looks like a pen) that writes in different fonts, but you cannot change the font after the robot has already been activated for that particular session
+  * The writing utensil would be held by the claws of the machine, which would write incredibly fast
+  * The ink used would be quick to dry so it wouldn't smudge
+  * Only a certain radiator attached to the machine's other claw would be able to erase the ink 
 * Visualization off the web
   * Typing and text-to-speech options (like above)
   *  As words are spoken, the words appear on a digital page with a tab in the corner that can be enlarged or made smaller
