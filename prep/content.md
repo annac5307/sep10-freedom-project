@@ -79,6 +79,8 @@ Going back to the hardware:
   * Text-to-speech option, so the words that appear on paper can be spoken if not typed 
   * The words can also be deleted in real time without leaving any traces
   * The words are written in a book with empty pages
+  * Expensive
+  * The machine would have a writing utensil (looks like a pen) that writes in different fonts, but you cannot change it after you select one at the start except it's held by robotic claws that write an
 * Visualization off the web
   * Typing and text-to-speech options (like above)
   *  As words are spoken, the words appear on a digital page with a tab in the corner that can be enlarged or made smaller
