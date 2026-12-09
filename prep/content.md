@@ -3,7 +3,7 @@ Topic: **Fiction Writing**
 
 ## Overview/Introduction/Context
 * Fiction writing is a type of literary creation in which the crafted stories are based on non-factual characters, settings, and/or events. 
-* With the rise of technology, it's vital that authors know how to utilize the provided tools. 
+* With the rise of technology, it's important for authors to know how to utilize the provided software and hardware in order to maximize their resources.
 
 ## Categories 
 
