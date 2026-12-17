@@ -22,10 +22,12 @@ Furthermore, I want to demonstrate through these future technology ideas that te
 For the next stage of the Engineering Design Process (plan the most promising solution), I plan to mentally lay out the different aspects of the software/hardware that I've already observed, such as that the more popular software tend to possess the ability to collaborate with many others and offer no absolute limit for how many documents/stories can be written, in order to identify what features the majority enjoys most and how that can be intertwined with technology without replacing fiction writing's core. Although I don't have an answer to that right now. 
 
 ### Skills 
-Skills I've learned since the last blog are how to 
+Skills I've learned since the last blog are how to easily identify similarities, and how to think of ideas creatively.
 
+#### Identifying similarities
+Since the future writing technologies are in regards to a specific field, in my case it's fiction writing, I knew that to maximize the devices' effectiveness I'd have to firstly pinpoint the topic's most prominently enjoyed aspects for users. I looked over the bullet points I listed for the software I found, allowing me to see that many of the software included features that involved formatting/layouts and unlimited documents. I chose to incorporate this information by making the aforementioned _Immediate-word-to-paper_ write words in a structured format onto a pre-made (empty) book, and both this technology and the _Visualization off the web_ don't have any limit for how much the user can write. 
 
-### Skills
+Moreover, I was taught that having examples of the topic at hand and having their details briefly listed out makes it easier to decipher the overlaps between the different items because it means I won't need to read long blocks of texts or look on the websites individually again. 
 
 
 [Previous](entry02.md) | [Next](entry04.md)
