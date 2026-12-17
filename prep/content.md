@@ -91,4 +91,5 @@ Going back to the hardware:
   *  As words are spoken, the words appear on a digital page with a tab in the corner that can be enlarged or made smaller
   *  In the tab, images are automatically selected off existing websites that match the ideas expressed through the words
   *  Can choose the number of images that appear in the tab
-  *  Users can decide the different aspects of the images that are chosen (Ex: color-scheme, setting, tone) 
+  *  Users can decide the different aspects of the images that are chosen (Ex: color-scheme, setting, tone)
+  *  Works on computers, tablets and phones
