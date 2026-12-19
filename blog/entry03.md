@@ -25,18 +25,16 @@ Furthermore, I want to demonstrate through these future technology ideas that te
 Skills I've learned since the last blog are how to easily identify similarities, and how to think of ideas efficiently.
 
 #### Identifying similarities
-<p>Since the future writing technologies are in regards to a specific field, in my case it's fiction writing, I knew that to maximize the devices' effectiveness I'd have to firstly pinpoint the topic's most prominently enjoyed aspects for users. I looked over the bullet points I listed for the software I found, allowing me to see that many of the software included features that involved formatting/layouts and unlimited documents. I chose to incorporate this information by making the aforementioned _Immediate-word-to-paper_ write words in a structured format onto a pre-made (empty) book, and both this technology and the _Visualization off the web_ don't have any limit for how much the user can write. </p>
+<p>Since the future writing technologies are in regards to a specific field, in my case it's fiction writing, I knew that to maximize the devices' effectiveness I'd have to firstly pinpoint the topic's most prominently enjoyed aspects for users. I looked over the bullet points I listed for the software I found, allowing me to see that many of the software included features that involved formatting/layouts and unlimited documents. I chose to incorporate this information by making the aforementioned <em>Immediate-word-to-paper</em> write words in a structured format onto a pre-made (empty) book, and both this technology and the <em>Visualization off the web</em> don't have any limit for how much the user can write. </p>
 
 Moreover, I was taught that having examples of the topic at hand and having their details briefly listed makes it easier to decipher the overlaps between the different items, which can be utilized not only for comparing software/hardware but also to contrast things like text. 
 
 #### Thinking efficiently
 <p>Using the information to create new technology requires thinking outside of the box. I initially had no idea of any devices due to the vast types of features that existing writing technology has. Do writers care more about formatting or being able to edit the text itself? How much are writers willing to spend on such technologies? These questions weren't getting me anywhere, so I had to start thinking of ideas differently. </p>
 
-<p>Instead of being so concerned about the exact details right from the start, I told myself to see the bigger picture of the technologies purposes'. What part of the storytelling process would these devices assist in the most? Would this technology help with visualization or characterization? Such questions quickly led me to success in conceiving potential writing technology. </p>
+<p>Instead of being so concerned about the exact details right from the start, I told myself to see the bigger picture of the <strong>technologies purposes'</strong>. What part of the storytelling process would these devices assist in the most? Would this technology help with visualization or characterization? Such questions quickly led me to success in conceiving potential writing technology. </p>
 
 This experience taught me that to think efficiently of any creation, it's important to consider the objective that'll shape said creation in order to have a clearer understanding of how it'd function.
-
-
 
 
 [Previous](entry02.md) | [Next](entry04.md)
