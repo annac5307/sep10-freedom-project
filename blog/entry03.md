@@ -6,7 +6,7 @@
 
 I also conceived the idea of "Visualization off the web", technology that would find existing images online that match the words being spoken/typed, and those images would be displayed in a digital window that can be resized. 
 
-I took inspiration from the reference window feature in <a href="https://ibispaint.com/about.jsp?lang=en">IbisPaint</a>, which is a window that users can insert reference images in while they digitally draw. I was additionally influenced from the split screen feature in <a href="https://www.literatureandlatte.com/scrivener/overview">Scrivener</a> that allowed users to have multiple documents/reference notes opened simultaneously. 
+<p>I took inspiration from the reference window feature in <a href="https://ibispaint.com/about.jsp?lang=en">IbisPaint</a>, which is a window that users can insert reference images in while they digitally draw. I was additionally influenced from the split screen feature in <a href="https://www.literatureandlatte.com/scrivener/overview">Scrivener</a> that allowed users to have multiple documents/reference notes opened simultaneously. </p>
 
 ### Finalizing my content
 To ensure that all of the contents were ready to be implemented in a website, I made sure that I added images for each software/hardware to add more visuals for the user. 
@@ -30,9 +30,11 @@ Skills I've learned since the last blog are how to easily identify similarities,
 Moreover, I was taught that having examples of the topic at hand and having their details briefly listed makes it easier to decipher the overlaps between the different items, which can be utilized not only for comparing software/hardware but also to contrast things like text. 
 
 #### Thinking efficiently
-<p>Using the information to create new technology requires thinking outside of the box. I initially had no idea of any devices due to the vast types of features that existing writing technology has. Do writers care more about formatting or being able to edit the text itself? How much are writers willing to spend on such technologies? There aren't any concrete answers to these questions, so I had to start thinking of ideas differently. </p>
+<p>Using the information to create new technology requires thinking outside of the box. I initially had no idea of any devices due to the vast types of features that existing writing technology has. Do writers care more about formatting or being able to edit the text itself? How much are writers willing to spend on such technologies? These questions weren't getting me anywhere, so I had to start thinking of ideas differently. </p>
 
-<p>Instead of being so concerned about the exact details right from the start, I told myself to see the bigger picture of the technologies purposes'. What part of the storytelling process would these devices assist in the most? Would this technology help with visualization or characterization? </p>
+<p>Instead of being so concerned about the exact details right from the start, I told myself to see the bigger picture of the technologies purposes'. What part of the storytelling process would these devices assist in the most? Would this technology help with visualization or characterization? Such questions quickly led me to success in conceiving potential writing technology. </p>
+
+This experience taught me that to think efficiently of any creation, it's important to consider the objective that'll shape said creation in order to have a clearer understanding of how it'd function.
 
 
 
